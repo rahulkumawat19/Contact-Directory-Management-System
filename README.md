@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Contact Directory Management System
 
 A console-based contact manager written in C++ using a **Binary Search Tree (BST)**.
@@ -19,3 +20,7 @@ g++ -std=c++11 main.cpp -o cdms
 ```
 
 ## Menu
+=======
+# Contact-Directory-Management-System
+Contact Directory Management System in C++ using Binary Search Tree, searching and tree traversal
+>>>>>>> 835e6ba0ccb27e456950a4b02cad4277d02c5199
