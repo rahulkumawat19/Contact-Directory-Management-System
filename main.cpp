@@ -203,7 +203,7 @@ int main() {
                 cout << "Contact deleted.\n";
             }
         }
-        else if (choices == 5) {
+        else if (choice == 5) {
             int t = readNumber("1.Inorder (A-Z) 2.Preorder 3.Postorder 4.Level order: ");
             if (t >= 1 && t <= 4) dir.traverse(t);
             else cout << "Invalid choice.\n";
